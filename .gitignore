@@ -1,0 +1,85 @@
+
+# ==============================
+# DATASETS - Do not upload
+# ==============================
+datasets/
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+
+# ==============================
+# TRAINED MODELS - Do not upload
+# ==============================
+models/
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# ==============================
+# Python cache files
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# Jupyter Notebook temporary files
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Virtual environments
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+
+# ==============================
+# Environment variables and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# IDE settings
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Logs and temporary files
+# ==============================
+*.log
+*.tmp
+*.bak
+temp/
+tmp/
+
+# ==============================
+# Python testing and coverage
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Build files
+# ==============================
+build/
+dist/
+*.egg-info/
