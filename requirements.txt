@@ -1,0 +1,7 @@
+streamlit>=1.68
+pandas>=3.0,<4
+numpy
+pyarrow
+scikit-learn==1.9.0
+joblib
+pymupdf>=1.24.3
